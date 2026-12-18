@@ -1,5 +1,7 @@
 # AI Text-to-SQL Assistant
 
+🚀 **[Live Demo](https://ai-text-to-sql-assistant.streamlit.app/)** | **[GitHub Repository](https://github.com/ByteNinjaaa/ai-text-to-sql-assistant)**
+
 An AI-powered application that converts natural language questions into SQL queries and retrieves results from a SQLite database.
 
 Users can ask questions in simple English, and the application uses Gemini AI to generate SQL, validate the query, execute it safely, and display results in an interactive dashboard.
