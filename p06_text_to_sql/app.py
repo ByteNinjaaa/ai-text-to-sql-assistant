@@ -1,10 +1,19 @@
+import sys
+from pathlib import Path
+
+# Add project root to Python import path
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT_ROOT))
+
 import streamlit as st
 import pandas as pd
+
+from p06_text_to_sql.core import answer_question, get_database_stats
+
 # Initialize query history
 if "query_history" not in st.session_state:
     st.session_state.query_history = []
 
-from p06_text_to_sql.core import answer_question, get_database_stats
 
 
 # Page configuration
